@@ -1,0 +1,12 @@
+{
+ "format": "flagtrail-transparency-v1",
+ "origin": "demo.flagtrail.local/flagsmith",
+ "key": "flagtrail+937a3644+AcUGn8LMbJBtThvhYifdkD6E044cuMX68MyOO4dGFTq3",
+ "checkpoints": [
+  {
+   "size": 38,
+   "file": "checkpoints/38.txt",
+   "proof": null
+  }
+ ]
+}
