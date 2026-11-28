@@ -7,6 +7,17 @@
    "size": 38,
    "file": "checkpoints/38.txt",
    "proof": null
+  },
+  {
+   "size": 44,
+   "file": "checkpoints/44.txt",
+   "proof": [
+    "AJQd2qmRUSRLPqHhqIQJjt7khjJtTPXU7R3T1iQxIsM=",
+    "mowUuww/vdknzTfIM/m49c5oD1xuY8vMwsndGCSF3wQ=",
+    "VZpSN162LwwDmgc03abYtIxCGQKoJ61IqLapDE4TUK8=",
+    "EPMGMsUC35vrCmtNvi9AXT6VUIWGS+oOA7h9wZBD0oU=",
+    "Y7jM3QuOAnENYOeXzNWj0brCw3aZRI2N7pXTq93amkU="
+   ]
   }
  ]
 }
